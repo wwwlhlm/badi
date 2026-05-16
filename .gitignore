@@ -25,3 +25,7 @@ yarn-error.log*
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
+.DS_Store
+public/.DS_Store
+src/.DS_Store
+.DS_Store
